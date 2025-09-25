@@ -37,7 +37,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-// Colores Duoc UC
+// Colores Duoc UC v
 val DuocNaranja = Color(0xFFFF6600)
 val DuocAzul = Color(0xFF003366)
 
