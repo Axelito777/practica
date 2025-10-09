@@ -40,7 +40,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
-
+// si
 // Colores del tema cinematográfico
 val CineRojo = Color(0xFFE50914)
 val CineNegro = Color(0xFF141414)
